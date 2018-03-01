@@ -23,6 +23,6 @@
 3. Разработка интерфейса
  
 # Разработать архитектуру приложения (диаграмма компонентов + описание)
-![](https://preview.ibb.co/frcwCc/Untitled_Diagram_1.png)
+![](https://i.imgur.com/jnf65ks.png)
  
 
